@@ -1,0 +1,3 @@
+# AQX Trader UI observations
+
+Screenshot supplied by the user, 14 December 2026. Route `/web/trade`; DEMO badge; USDCAD selected. Right-hand Trade panel has BUY/SELL quotes, Order Type (Market), Volume (Min: 0.01), Swap to Units, Fill Policy (Immediate or Cancel), Stop Loss and Take Profit with Price/Points. Bottom action displays MARKET CLOSED. Bottom workspace tabs: Open Positions, Pending Orders, Positions History, Orders & Deals. Bulk Close dropdown and position columns Order No., Symbol, Type, Volume, Entry Price, Take Profit, Stop Loss, Edit, Close. No open positions shown. Screenshot does not establish DOM roles, login fields, pending types, expiry options, or confirmation dialogs. No live execution verified.
