@@ -1,0 +1,15 @@
+{
+  "name": "aquariux-qa",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "typecheck": "tsc --noEmit",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.1",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.2",
+    "dotenv": "^16.4.7"
+  }
+}
